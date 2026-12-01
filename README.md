@@ -1,2 +1,2 @@
 # منصة الأمين لتحفيظ القرآن الكريم
-Run: `node server.js` (Node 22.5+). Env: ADMIN_CODE, TURSO_DATABASE_URL, TURSO_AUTH_TOKEN.
+Cloudflare Worker + Turso (libSQL). Deploy: `npx wrangler deploy`; secrets: TURSO_DATABASE_URL, TURSO_AUTH_TOKEN, ADMIN_CODE.

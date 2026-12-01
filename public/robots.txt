@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /quran.json
+
+Sitemap: https://al-amin-platform.alamin-hifz.workers.dev/sitemap.xml
